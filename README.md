@@ -1,8 +1,21 @@
 # 🎬 Análisis de Sentimiento en Reseñas de Películas (IMDB)
 
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=matplotlib&logoColor=white)](https://matplotlib.org/)
+[![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)](https://seaborn.pydata.org/)
+
 Este repositorio contiene un proyecto práctico de **Procesamiento de Lenguaje Natural (PLN)** enfocado en la clasificación binaria de opiniones. El objetivo principal es predecir si una reseña cinematográfica es **positiva** o **negativa** a partir del texto escrito por el usuario.
 
 El modelo está construido sobre el popular conjunto de datos **IMDB Dataset**, utilizando técnicas clásicas de vectorización de texto y algoritmos de aprendizaje automático (Machine Learning) supervisado.
+
+## 📸 Captura de pantalla
+
+<!-- Añade la captura de la aplicación en la raíz del proyecto con el nombre capture.jpg. -->
+![Captura de pantalla de la aplicación](./capture.jpg)
 
 ---
 
