@@ -12,10 +12,10 @@ Este repositorio contiene un proyecto práctico de **Procesamiento de Lenguaje N
 
 El modelo está construido sobre el popular conjunto de datos **IMDB Dataset**, utilizando técnicas clásicas de vectorización de texto y algoritmos de aprendizaje automático (Machine Learning) supervisado.
 
-## 📸 Captura de pantalla
+## 📸
 
 <!-- Añade la captura de la aplicación en la raíz del proyecto con el nombre capture.jpg. -->
-![Captura de pantalla de la aplicación](./capture.jpg)
+![](./sentiment.png)
 
 ---
 
